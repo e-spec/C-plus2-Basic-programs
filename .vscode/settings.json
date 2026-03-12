@@ -1,0 +1,9 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "$env:PATH = 'C:\\msys64\\ucrt64\\bin;C:\\msys64\\usr\\bin;' + $env:PATH; cd $dir; g++.exe $fileName -o out.exe; if($?) { .\\out.exe }"
+    },
+    "code-runner.runInTerminal": true,
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\msys64\\ucrt64\\bin;C:\\msys64\\usr\\bin;${env:PATH}"
+    }
+}
